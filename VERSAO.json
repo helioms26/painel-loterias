@@ -1,9 +1,9 @@
 {
- "versao": "19.31",
+ "versao": "19.32",
  "nome": "Painel Loterias",
- "geradoEm": "2026-11-23T14:06:00Z",
- "geradoEmBrasilia": "2026-11-23 11:06",
- "commitDoConteudo": "atualizacao semanal de dados v19.31 (23/11/2026) — hash preenchido apos o push",
+ "geradoEm": "2026-11-30T16:20:00Z",
+ "geradoEmBrasilia": "2026-11-30 13:20",
+ "commitDoConteudo": "atualizacao semanal de dados v19.32 (30/11/2026) - hash preenchido apos o push",
  "publicadoEm": "https://helioms26.github.io/painel-loterias/",
  "figma": {
   "arquivo": "https://www.figma.com/design/A9hm8FcF7ctUhve0KR2aM7",
@@ -15,57 +15,57 @@
   "limite": "plano Starter com assento View = 6 chamadas de MCP por MÊS; renova no dia 1"
  },
  "baseDeDados": {
-  "fechadaEm": "22/11/2026",
+  "fechadaEm": "29/11/2026",
   "concursosPorModalidade": {
    "lotofacil": {
-    "ultimoConcurso": 3835,
-    "data": "22/11/2026",
+    "ultimoConcurso": 3841,
+    "data": "29/11/2026",
     "acumulado": false,
-    "proximoSorteio": "23/11/2026",
-    "estimativa": 2000000
+    "proximoSorteio": "30/11/2026",
+    "estimativa": 2000000.0
    },
    "megasena": {
-    "ultimoConcurso": 3089,
-    "data": "22/11/2026",
+    "ultimoConcurso": 3092,
+    "data": "29/11/2026",
     "acumulado": true,
-    "proximoSorteio": "24/11/2026",
-    "estimativa": 65000000
+    "proximoSorteio": "01/12/2026",
+    "estimativa": 88000000.0
    },
    "quina": {
-    "ultimoConcurso": 7172,
-    "data": "19/11/2026",
-    "acumulado": true,
-    "proximoSorteio": "29/11/2026",
-    "estimativa": 50000000,
-    "nota": "proximo concurso (7173, 29/11) e o especial QUINA FRIDAY, novidade de 2026: R$ 50 mi, aposta a R$ 2,50 so neste concurso, premio principal desce para as faixas menores se ninguem acertar; sorteios regulares suspensos de 20 a 28/11"
+    "ultimoConcurso": 7173,
+    "data": "29/11/2026",
+    "acumulado": false,
+    "proximoSorteio": "30/11/2026",
+    "estimativa": 600000.0,
+    "nota": "desfecho da QUINA FRIDAY: o 7173 (29/11, especial, aposta R$ 2,50) arrecadou R$ 85,77 mi e teve 2 ganhadores da quina com R$ 39.642.033,30 cada - o rolldown nao foi acionado; sorteios regulares retomados no 7174 (30/11), estimativa R$ 0,6 mi"
    },
    "lotomania": {
-    "ultimoConcurso": 3001,
-    "data": "18/11/2026",
+    "ultimoConcurso": 3004,
+    "data": "27/11/2026",
     "acumulado": true,
-    "proximoSorteio": "23/11/2026",
-    "estimativa": 2000000
+    "proximoSorteio": "30/11/2026",
+    "estimativa": 4200000.0
    },
    "timemania": {
-    "ultimoConcurso": 2471,
-    "data": "22/11/2026",
+    "ultimoConcurso": 2474,
+    "data": "29/11/2026",
     "acumulado": true,
-    "proximoSorteio": "24/11/2026",
-    "estimativa": 30000000
+    "proximoSorteio": "01/12/2026",
+    "estimativa": 32000000.0
    },
    "duplasena": {
-    "ultimoConcurso": 3034,
-    "data": "18/11/2026",
+    "ultimoConcurso": 3037,
+    "data": "27/11/2026",
     "acumulado": true,
-    "proximoSorteio": "23/11/2026",
-    "estimativa": 14600000
+    "proximoSorteio": "30/11/2026",
+    "estimativa": 16500000.0
    },
    "diadesorte": {
-    "ultimoConcurso": 1353,
-    "data": "22/11/2026",
+    "ultimoConcurso": 1359,
+    "data": "29/11/2026",
     "acumulado": true,
-    "proximoSorteio": "23/11/2026",
-    "estimativa": 2600000
+    "proximoSorteio": "30/11/2026",
+    "estimativa": 700000.0
    },
    "supersete": {
     "ultimoConcurso": 909,
@@ -76,64 +76,59 @@
     "statusCongelado": true
    },
    "maismilionaria": {
-    "ultimoConcurso": 408,
-    "data": "18/11/2026",
+    "ultimoConcurso": 411,
+    "data": "27/11/2026",
     "acumulado": true,
-    "proximoSorteio": "23/11/2026",
-    "estimativa": 117000000
+    "proximoSorteio": "02/12/2026",
+    "estimativa": 120000000.0
    }
   },
   "arquivos": {
    "apostas.json": 20734,
-   "dates_diadesorte.json": 25954,
-   "dates_duplasena.json": 59574,
-   "dates_lotofacil.json": 75594,
-   "dates_lotomania.json": 58914,
-   "dates_maismilionaria.json": 7645,
-   "dates_megasena.json": 60674,
-   "dates_quina.json": 142334,
+   "dates_diadesorte.json": 26074,
+   "dates_duplasena.json": 59634,
+   "dates_lotofacil.json": 75714,
+   "dates_lotomania.json": 58974,
+   "dates_maismilionaria.json": 7702,
+   "dates_megasena.json": 60734,
+   "dates_quina.json": 142354,
    "dates_supersete.json": 17164,
-   "dates_timemania.json": 48314,
-   "diadesorte.json": 71371,
-   "duplasena.json": 208240,
-   "historico_crivo.json": 44426,
-   "lotofacil.json": 321034,
-   "lotomania.json": 326003,
-   "maismilionaria.json": 19059,
-   "megasena.json": 119365,
-   "premios_diadesorte.json": 106926,
-   "premios_duplasena.json": 289274,
-   "premios_lotofacil.json": 340597,
-   "premios_lotomania.json": 300291,
-   "premios_maismilionaria.json": 53648,
-   "premios_megasena.json": 191265,
-   "premios_quina.json": 487857,
+   "dates_timemania.json": 48374,
+   "diadesorte.json": 71691,
+   "duplasena.json": 208447,
+   "historico_crivo.json": 44475,
+   "lotofacil.json": 321538,
+   "lotomania.json": 326330,
+   "maismilionaria.json": 19197,
+   "megasena.json": 119482,
+   "premios_diadesorte.json": 107417,
+   "premios_duplasena.json": 289628,
+   "premios_lotofacil.json": 341124,
+   "premios_lotomania.json": 300604,
+   "premios_maismilionaria.json": 54046,
+   "premios_megasena.json": 191451,
+   "premios_quina.json": 487944,
    "premios_supersete.json": 70084,
-   "premios_timemania.json": 219506,
-   "quina.json": 242742,
-   "status.json": 3593,
+   "premios_timemania.json": 219797,
+   "quina.json": 242776,
+   "status.json": 3986,
    "supersete.json": 32617,
-   "timemania.json": 148852
+   "timemania.json": 149053
   },
   "totalArquivos": 30,
-  "concursosNovosNestaVersao": 25,
-  "fonteDaColeta": "dashboard/atualizar_tudo.ps1 rodado na maquina do Helio pela rotina semanal de 23/11/2026; verificacao de integridade passou nas nove modalidades; Super Sete sem resposta da API, base segue no 909"
+  "concursosNovosNestaVersao": 28,
+  "fonteDaColeta": "dashboard/atualizar_tudo.ps1 rodado na maquina do Helio pela rotina semanal de 30/11/2026; verificacao de integridade passou nas nove modalidades; Super Sete sem resposta da API (500), base segue no 909"
  },
  "indiceCrivoNaPublicacao": [
   {
-   "modalidade": "Quina",
-   "indice": 0.7803,
-   "observacao": "percentil 97,9 da historia da modalidade (recorde 1,0194, Quina de Sao Joao 2018); estimativa R$ 50 mi para o 7173 (29/11) — ATENCAO: e o especial QUINA FRIDAY, formato novo sem edicao anterior; o modelo de volume nao tem como calibra-lo, o preco cai para R$ 2,50 e o premio desce de faixa se ninguem acertar — o 0,78 NAO e confiavel, provavelmente otimista no rateio e pessimista no RTP"
-  },
-  {
-   "modalidade": "Dia de Sorte",
-   "indice": 0.5377,
-   "observacao": "percentil 91,5 (recorde 0,8316); acumulada, estimativa R$ 2,6 mi para o 1354 (23/11)"
-  },
-  {
    "modalidade": "Timemania",
-   "indice": 0.5349,
-   "observacao": "percentil 84,4 (recorde 1,0135); acumulada, estimativa R$ 30,0 mi para o 2472 (24/11)"
+   "indice": 0.5561,
+   "observacao": "percentil 87,0 da historia da modalidade (recorde 1,0135, Natal de 2025); acumulada, estimativa R$ 32,0 mi para o 2475 (01/12)"
+  },
+  {
+   "modalidade": "Dupla-Sena",
+   "indice": 0.499,
+   "observacao": "percentil 89,0 (recorde 0,7130); acumulada, estimativa R$ 16,5 mi para o 3038 (30/11)"
   },
   {
    "modalidade": "Super Sete",
@@ -141,29 +136,34 @@
    "observacao": "status congelado desde 09/10/2026 - indice calculado com premio velho, nao confiavel"
   },
   {
-   "modalidade": "Dupla-Sena",
-   "indice": 0.4604,
-   "observacao": "percentil 84,0 (recorde 0,7130); acumulada, estimativa R$ 14,6 mi para o 3035 (23/11)"
-  },
-  {
    "modalidade": "Lotofácil",
-   "indice": 0.3615,
-   "observacao": "percentil 36,9; nao acumulada, estimativa R$ 2,0 mi"
+   "indice": 0.3623,
+   "observacao": "percentil 38,3; nao acumulada, estimativa R$ 2,0 mi para o 3842 (30/11)"
   },
   {
    "modalidade": "Mega-Sena",
-   "indice": 0.3008,
-   "observacao": "percentil 49,3; acumulada, estimativa R$ 65,0 mi para o 3090 (24/11)"
+   "indice": 0.355,
+   "observacao": "percentil 61,8; acumulada (8 concursos), estimativa R$ 88,0 mi para o 3093 (01/12) - a correcao de volume segura o indice apesar do premio"
+  },
+  {
+   "modalidade": "Dia de Sorte",
+   "indice": 0.313,
+   "observacao": "percentil 44,9; acumulada, estimativa R$ 0,7 mi para o 1360 (30/11)"
   },
   {
    "modalidade": "+Milionária",
-   "indice": 0.2979,
-   "observacao": "acumulada em R$ 115,7 mi, estimativa R$ 117 mi para o 409 (23/11)"
+   "indice": 0.2999,
+   "observacao": "acumulada em R$ 115,7 mi, estimativa R$ 120 mi para o 412 (02/12); sem percentil (fora da varredura historica)"
   },
   {
    "modalidade": "Lotomania",
-   "indice": 0.2267,
-   "observacao": "percentil 14,0; nao acumulada, estimativa R$ 2,0 mi"
+   "indice": 0.2864,
+   "observacao": "percentil 40,6; acumulada, estimativa R$ 4,2 mi para o 3005 (30/11)"
+  },
+  {
+   "modalidade": "Quina",
+   "indice": 0.1414,
+   "observacao": "percentil 0,0 (abaixo de toda a amostra historica de sorteios ganhos); pos-Friday, estimativa R$ 0,6 mi para o 7174 (30/11)"
   }
  ],
  "artefatos": {
@@ -190,11 +190,12 @@
   "faz": "recalcula o índice CRIVO e avisa se alguma acumulação passou a valer a pena"
  },
  "mudancasDaVersao": [
-  "Atualizacao semanal de dados pela rotina agendada (23/11/2026): 25 concursos novos, nenhum reparo. Nenhuma mudanca de codigo.",
-  "Base ate 22/11/2026: Mega-Sena 3089, Lotofacil 3835, Quina 7172, Lotomania 3001, Dupla-Sena 3034, Timemania 2471, Dia de Sorte 1353, +Milionaria 408. Super Sete segue travado no 909 (API sem resposta na coleta).",
-  "historico_crivo.json regerado: 4.747 sorteios avaliados, 5 cruzaram 1,00. Afericao de preco dentro de 10% em todas as modalidades com n>=8.",
-  "GATILHO DE REVISAO: a Caixa criou o especial QUINA FRIDAY (concurso 7173, 29/11/2026, R$ 50 mi). Regras ineditas: aposta simples a R$ 2,50 (so neste concurso), premio principal NAO acumula (desce para quadra/terno/duque se ninguem acertar a quina) e os sorteios regulares ficaram suspensos de 20 a 28/11. O indice 0,7803 que o painel mostra trata o 7173 como acumulacao comum e NAO vale para ele: multiplicadorEspecial nao conhece essa edicao (zero edicoes anteriores), o preco usado esta errado e a regra de rolldown muda o retorno esperado. Fonte: imprensa de 22/11; regulamento oficial da Caixa nao conferido.",
-  "Quina Friday detectada tambem nos dados: valorAcumuladoConcursoEspecial = R$ 62,2 mi no 7172, proximo sorteio pulando de 20/11 para 29/11."
+  "Atualizacao semanal de dados pela rotina agendada (30/11/2026): 28 concursos novos, nenhum reparo. Nenhuma mudanca de codigo.",
+  "Base ate 29/11/2026: Mega-Sena 3092, Lotofacil 3841, Quina 7173, Lotomania 3004, Dupla-Sena 3037, Timemania 2474, Dia de Sorte 1359, +Milionaria 411. Super Sete segue travado no 909 (API devolveu 500 na coleta).",
+  "historico_crivo.json regerado: 4.754 sorteios avaliados, 5 cruzaram 1,00. Afericao de preco dentro de 10% onde n>=8; Super Sete 10,6% com n=3 (amostra pequena, sinalizada).",
+  "DESFECHO DA QUINA FRIDAY (gatilho da v19.31): o 7173 arrecadou R$ 85,77 mi (uma Quina comum arrecada ~R$ 10 mi) e teve 2 ganhadores da quina, R$ 39.642.033,30 cada - o rolldown nao foi acionado. A desconfianca declarada sobre o indice 0,7803 se confirmou: a multidao de evento diluiu o rateio.",
+  "especialDoAno da Quina preenchido no status.json a partir do indicadorConcursoEspecial=2 do 7173; o da Lotofacil (3780, Independencia) preservado.",
+  "Mega-Sena acumulada ha 8 concursos: estimativa R$ 88 mi para o 3093 (01/12), maior premio da rodada, indice 0,3550 (percentil 61,8)."
  ],
  "validacaoDaCalibracao": {
   "duplaSena_dentroDoMesmoSorteio": 0.8504,
@@ -217,7 +218,7 @@
   "a pasta dashboard/ e a geracao de julho e NAO pode ser publicada; ela so e mantida porque atualizar_tudo.ps1 ainda coleta dados corretamente"
  ],
  "varreduraHistorica": {
-  "sorteiosMedidos": 4747,
+  "sorteiosMedidos": 4754,
   "cruzaram1": 5,
   "cruzamentos": [
    {
